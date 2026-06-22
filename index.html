@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="Yan Living, l'art de vivre contemporain au cœur de Casablanca — architecture moderne, finitions haut de gamme et emplacement privilégié." />
+  <title>YAN LIVING — L'Art de Vivre Contemporain</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════ NAVBAR ═══════════════════════════ -->
+  <header class="navbar" id="navbar">
+    <a href="#hero" class="logo">
+      <img src="https://yanliving.com/wp-content/uploads/2026/01/Yan-Living.png" alt="YAN LIVING" />
+    </a>
+    <nav class="nav-links">
+      <a href="#hero">Accueil</a>
+      <a href="#rooftop">Rooftop</a>
+      <a href="#emplacement">Emplacement</a>
+      <a href="#projets">Projets</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="tel:+2120762290202" class="nav-cta">
+      <span>+212 762 290 202</span>
+    </a>
+    <button class="burger" id="burger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" id="mobileClose" aria-label="Fermer">✕</button>
+    <a href="#hero" class="mob-link">Accueil</a>
+    <a href="#rooftop" class="mob-link">Rooftop</a>
+    <a href="#emplacement" class="mob-link">Emplacement</a>
+    <a href="#projets" class="mob-link">Projets</a>
+    <a href="#contact" class="mob-link">Contact</a>
+    <a href="tel:+2120762290202" class="mob-cta">+212 762 290 202</a>
+  </div>
+  <div class="mobile-backdrop" id="mobileBackdrop"></div>
+
+  <!-- ═══════════════════════════ HERO ═══════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-media">
+      <!-- VIDÉO HERO — remplacez le src par votre chemin de fichier -->
+      <video
+        class="hero-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="auto"
+        poster="https://yanliving.com/wp-content/uploads/2025/07/night-1-700x521.png"
+      >
+        <source src="https://yanliving.com/wp-content/uploads/2026/01/12081.mp4" type="video/mp4" />
+        <!-- Fallback image si la vidéo ne charge pas -->
+        <img
+          src="https://yanliving.com/wp-content/uploads/2025/07/night-1-700x521.png"
+          alt="Yan Living CFC"
+        />
+      </video>
+      <div class="hero-overlay"></div>
+      <!-- Bouton mute/unmute -->
+      <button class="mute-btn" id="muteBtn" aria-label="Activer le son">
+        <svg class="icon-mute" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M11 5L6 9H2v6h4l5 4V5z"/>
+          <line x1="23" y1="9" x2="17" y2="15"/>
+          <line x1="17" y1="9" x2="23" y2="15"/>
+        </svg>
+        <svg class="icon-unmute" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="display:none">
+          <path d="M11 5L6 9H2v6h4l5 4V5z"/>
+          <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+          <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Scrolling ticker -->
+    <div class="ticker">
+      <div class="ticker-track">
+        <span>YAN LIVING&nbsp;—&nbsp;</span>
+        <span>CASABLANCA&nbsp;—&nbsp;</span>
+        <span>ARCHITECTURE CONTEMPORAINE&nbsp;—&nbsp;</span>
+        <span>FINITIONS HAUT DE GAMME&nbsp;—&nbsp;</span>
+        <span>RÉSIDENCE DE STANDING&nbsp;—&nbsp;</span>
+        <span>YAN LIVING&nbsp;—&nbsp;</span>
+        <span>CASABLANCA&nbsp;—&nbsp;</span>
+        <span>ARCHITECTURE CONTEMPORAINE&nbsp;—&nbsp;</span>
+        <span>FINITIONS HAUT DE GAMME&nbsp;—&nbsp;</span>
+        <span>RÉSIDENCE DE STANDING&nbsp;—&nbsp;</span>
+      </div>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">Développement Immobilier · Casablanca</p>
+      <h1 class="hero-title">
+        <em>L'art de vivre</em><br />
+        contemporain
+      </h1>
+      <p class="hero-sub">Architecture moderne, finitions haut de gamme<br />et emplacement privilégié au cœur de Casablanca.</p>
+      <div class="hero-ctas">
+        <a href="#projets" class="btn btn-primary">Explorer Nos Projets</a>
+        <button type="button" class="btn btn-ghost" data-brochure="open" aria-label="Télécharger la Brochure">Télécharger la Brochure</button>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ STATS ═══════════════════════════ -->
+  <section class="stats">
+    <div class="stat-item reveal">
+      <span class="stat-num" data-target="2">0</span>
+      <span class="stat-label">Projets Actifs</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item reveal">
+      <span class="stat-num" data-target="5">0</span>
+      <span class="stat-label">Années d'Expérience</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item reveal">
+      <span class="stat-num" data-target="100">0</span><span class="stat-pct">%</span>
+      <span class="stat-label">Satisfaction Client</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item reveal">
+      <span class="stat-num" data-target="1">0</span>
+      <span class="stat-label">Ville d'Excellence</span>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ ROOFTOP ═══════════════════════════ -->
+  <section class="rooftop" id="rooftop">
+    <div class="rooftop-overlay"></div>
+    <div class="rooftop-content reveal">
+      <p class="section-eyebrow light">Expérience Exclusive</p>
+      <h2 class="section-title light">Un Rooftop<br /><em>d'exception</em></h2>
+      <p class="section-body light">
+        Profitez d'un espace en hauteur aménagé pour la détente et la convivialité.
+        Une terrasse design, un cadre lumineux et une vue imprenable pour vivre
+        chaque moment sous le signe du confort et du raffinement.
+      </p>
+      <a href="#contact" class="btn btn-primary">Prendre Rendez-vous</a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ EMPLACEMENT ═══════════════════════════ -->
+  <section class="emplacement" id="emplacement">
+    <div class="emplacement-header reveal">
+      <p class="section-eyebrow light">Localisation Stratégique</p>
+      <h2 class="section-title light">Emplacement Projet<br /><em>Yan Living CFC</em></h2>
+      <p class="section-body light">
+        Là où la qualité supérieure rencontre des professionnels de confiance —
+        au cœur du Casablanca Finance City.
+      </p>
+    </div>
+    <div class="map-wrapper reveal">
+      <video
+        class="map-video"
+        muted
+        loop
+        playsinline
+        preload="metadata"
+        poster="https://yanliving.com/wp-content/uploads/2026/03/Plan-de-travail-6@2x-1.png"
+      >
+        <source src="Darwinma Yan living VD.mp4" type="video/mp4" />
+        <img
+          src="https://yanliving.com/wp-content/uploads/2026/03/Plan-de-travail-6@2x-1.png"
+          alt="Plan de localisation Yan Living CFC"
+        />
+      </video>
+      <div class="map-video-overlay">
+        <button type="button" class="map-video-control map-video-sound" id="mapAudioBtn" aria-label="Activer le son">🔈</button>
+        <button type="button" class="map-video-control map-video-play" id="mapPlayBtn" aria-label="Lire la vidéo">▶</button>
+        <button type="button" class="map-video-control map-video-zoom" id="mapZoomBtn" aria-label="Zoomer">⛶</button>
+      </div>
+    </div>
+    <div class="location-cards reveal">
+      <div class="loc-card">
+        <div class="loc-icon">🏦</div>
+        <h4>CFC</h4>
+        <p>Casablanca Finance City — Hub économique international</p>
+      </div>
+      <div class="loc-card">
+        <div class="loc-icon">✈️</div>
+        <h4>Aéroport</h4>
+        <p>À 30 min de l'aéroport Mohammed V</p>
+      </div>
+      <div class="loc-card">
+        <div class="loc-icon">🛤️</div>
+        <h4>Accès</h4>
+        <p>Connexion directe aux grands axes routiers</p>
+      </div>
+      <div class="loc-card">
+        <div class="loc-icon">🏫</div>
+        <h4>Services</h4>
+        <p>Écoles, hôpitaux et commerces à proximité</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ PROJETS ═══════════════════════════ -->
+  <section class="projets" id="projets">
+    <div class="projets-header reveal">
+      <p class="section-eyebrow">Portfolio</p>
+      <h2 class="section-title">Nos <em>Projets</em></h2>
+    </div>
+    <div class="projects-grid">
+
+      <!-- Project 1 -->
+      <article class="project-card reveal">
+        <div class="project-img-wrap">
+          <img
+            src="https://yanliving.com/wp-content/uploads/2025/07/night-1-700x521.png"
+            alt="YAN LIVING CFC"
+            loading="lazy"
+          />
+          <div class="project-overlay">
+            <a href="#projectModal" class="project-overlay-btn" data-project="cfc">Voir le Projet →</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="project-tag">Résidence</span>
+            <span class="project-tag">Tower</span>
+            <span class="project-year">2025</span>
+          </div>
+          <h3 class="project-name">YAN LIVING CFC</h3>
+          <p class="project-desc">Résidence de standing au cœur du Casablanca Finance City, offrant des appartements modernes avec vue panoramique.</p>
+          <a href="#projectModal" class="project-link" data-project="cfc">Découvrir →</a>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="project-card reveal">
+        <div class="project-img-wrap">
+          <img
+            src="https://yanliving.com/wp-content/uploads/2025/07/facade2-scaled-700x521.jpg"
+            alt="Yan Living L'Hermitage"
+            loading="lazy"
+          />
+          <div class="project-overlay">
+            <a href="#projectModal" class="project-overlay-btn" data-project="lhermitage">Voir le Projet →</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="project-tag">Résidence</span>
+            <span class="project-tag">Tower</span>
+            <span class="project-year">2025</span>
+          </div>
+          <h3 class="project-name">Yan Living L'Hermitage</h3>
+          <p class="project-desc">Un écrin d'élégance alliant architecture contemporaine et confort absolu dans l'un des quartiers les plus prisés de Casablanca.</p>
+          <a href="#projectModal" class="project-link" data-project="lhermitage">Découvrir →</a>
+        </div>
+      </article>
+
+    </div>
+    <div class="projects-cta reveal">
+      <a href="https://api.whatsapp.com/send/?phone=212762290202" class="btn btn-primary" target="_blank" rel="noopener">💬 Parler avec un Conseiller</a>
+    </div>
+  </section>
+
+  <div class="project-modal" id="projectModal" aria-hidden="true">
+    <div class="project-modal-backdrop" id="projectModalBackdrop"></div>
+    <div class="project-modal-card">
+      <button type="button" class="project-modal-close" id="projectModalClose" aria-label="Fermer">×</button>
+      <div class="project-modal-top">
+        <div class="project-modal-image-wrap">
+          <img src="" alt="" id="projectModalImage" />
+        </div>
+        <div class="project-modal-info">
+          <span class="project-modal-badge" id="projectModalBadge"></span>
+          <h3 id="projectModalTitle"></h3>
+          <p id="projectModalSubtitle"></p>
+          <div class="project-modal-meta" id="projectModalMeta"></div>
+        </div>
+      </div>
+      <div class="project-modal-body">
+        <div class="project-modal-section">
+          <h4>Aperçu du projet</h4>
+          <p id="projectModalDescription"></p>
+          <ul class="project-modal-list" id="projectModalOverview"></ul>
+        </div>
+        <div class="project-modal-section">
+          <h4>Caractéristiques</h4>
+          <ul class="project-modal-features" id="projectModalFeatures"></ul>
+        </div>
+        <div class="project-modal-section project-modal-footer">
+          <a href="tel:+212762290202" class="btn btn-primary">Appelez-nous</a>
+          <a href="#contact" class="btn btn-ghost-light">Contactez-nous</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════ BROCHURE MODAL ═══════════════════════════ -->
+  <div class="project-modal" id="brochureModal" aria-hidden="true">
+    <div class="project-modal-backdrop" id="brochureModalBackdrop"></div>
+    <div class="project-modal-card">
+      <button type="button" class="project-modal-close" id="brochureModalClose" aria-label="Fermer">×</button>
+      <div class="project-modal-body">
+        <div class="project-modal-section">
+          <h3 style="text-align: center; margin-bottom: 1.5rem;">Télécharger la Brochure</h3>
+          <p style="text-align: center; color: var(--grey); margin-bottom: 2rem;">Complétez le formulaire pour recevoir notre brochure détaillée</p>
+          <form id="brochureForm" style="max-width: 450px; margin: 0 auto;">
+            <div style="margin-bottom: 1.5rem;">
+              <label for="brochureName" style="display: block; color: var(--cream); margin-bottom: 0.5rem; font-size: 0.9rem;">Nom complet</label>
+              <input type="text" id="brochureName" name="name" required style="width: 100%; padding: 0.75rem; border: 1px solid var(--border); border-radius: var(--radius); background: rgba(255,255,255,0.05); color: var(--cream); font-family: var(--font-body);" />
+            </div>
+            <div style="margin-bottom: 1.5rem;">
+              <label for="brochureEmail" style="display: block; color: var(--cream); margin-bottom: 0.5rem; font-size: 0.9rem;">Email</label>
+              <input type="email" id="brochureEmail" name="email" required style="width: 100%; padding: 0.75rem; border: 1px solid var(--border); border-radius: var(--radius); background: rgba(255,255,255,0.05); color: var(--cream); font-family: var(--font-body);" />
+            </div>
+            <div style="margin-bottom: 1.5rem;">
+              <label for="brochurePhone" style="display: block; color: var(--cream); margin-bottom: 0.5rem; font-size: 0.9rem;">Téléphone</label>
+              <input type="tel" id="brochurePhone" name="phone" style="width: 100%; padding: 0.75rem; border: 1px solid var(--border); border-radius: var(--radius); background: rgba(255,255,255,0.05); color: var(--cream); font-family: var(--font-body);" />
+            </div>
+            <div style="margin-bottom: 2rem;">
+              <label for="brochureProject" style="display: block; color: var(--cream); margin-bottom: 0.5rem; font-size: 0.9rem;">Projet d'intérêt</label>
+              <select id="brochureProject" name="project" style="width: 100%; padding: 0.75rem; border: 1px solid var(--border); border-radius: var(--radius); background: rgba(255,255,255,0.05); color: var(--cream); font-family: var(--font-body);">
+                <option value="" style="background: var(--dark); color: var(--cream);">Sélectionner un projet</option>
+                <option value="cfc" style="background: var(--dark); color: var(--cream);">YAN LIVING CFC</option>
+                <option value="lhermitage" style="background: var(--dark); color: var(--cream);">Yan Living L'Hermitage</option>
+                <option value="both" style="background: var(--dark); color: var(--cream);">Les deux projets</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">Télécharger la Brochure</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════ GALLERY ═══════════════════════════ -->
+  <section class="gallery" id="gallery">
+    <div class="gallery-strip">
+      <div class="gallery-track">
+        <img src="https://yanliving.com/wp-content/uploads/2026/03/Plan-de-travail-6-copie-2@2x-2.png" alt="Plan 1" loading="lazy" />
+        <img src="https://yanliving.com/wp-content/uploads/2026/03/Plan-de-travail-6-copie@2x.png" alt="Plan 2" loading="lazy" />
+        <img src="https://yanliving.com/wp-content/uploads/2026/03/Plan-de-travail-6@2x-2.png" alt="Plan 3" loading="lazy" />
+        <img src="https://yanliving.com/wp-content/uploads/2025/07/night-1-700x521.png" alt="Night view" loading="lazy" />
+        <img src="https://yanliving.com/wp-content/uploads/2025/07/facade2-scaled-700x521.jpg" alt="Facade" loading="lazy" />
+        <!-- Duplicate for infinite loop -->
+        <img src="https://yanliving.com/wp-content/uploads/2026/03/Plan-de-travail-6-copie-2@2x-2.png" alt="Plan 1" loading="lazy" />
+        <img src="https://yanliving.com/wp-content/uploads/2026/03/Plan-de-travail-6-copie@2x.png" alt="Plan 2" loading="lazy" />
+        <img src="https://yanliving.com/wp-content/uploads/2026/03/Plan-de-travail-6@2x-2.png" alt="Plan 3" loading="lazy" />
+        <img src="https://yanliving.com/wp-content/uploads/2025/07/night-1-700x521.png" alt="Night view" loading="lazy" />
+        <img src="https://yanliving.com/wp-content/uploads/2025/07/facade2-scaled-700x521.jpg" alt="Facade" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ CONTACT ═══════════════════════════ -->
+  <section class="contact" id="contact">
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <p class="section-eyebrow">Parlons-en maintenant</p>
+        <h2 class="section-title">Télécharger<br /><em>la Plaquette</em></h2>
+        <p class="section-body">Retrouvez tous les détails de nos projets en cours — plans, finitions, et disponibilités.</p>
+
+        <div class="contact-details">
+          <div class="contact-row">
+            <span class="c-icon">📧</span>
+            <a href="mailto:Contact@yanliving.ma">Contact@yanliving.ma</a>
+          </div>
+          <div class="contact-row">
+            <span class="c-icon">📞</span>
+            <a href="tel:+2120762290202">+212 762 290 202</a>
+          </div>
+          <div class="contact-row">
+            <span class="c-icon">📍</span>
+            <a href="https://www.google.com/maps/search/?api=1&query=07+route+El+jadida+Casablanca" target="_blank" rel="noopener">07, route El Jadida, Casablanca</a>
+          </div>
+          <div class="contact-row">
+            <span class="c-icon">🕐</span>
+            <span>Lun–Sam · 9h00 – 19h00</span>
+          </div>
+        </div>
+
+        <div class="social-row">
+          <a href="https://www.facebook.com/people/YAN-Living/61557669974969/" target="_blank" rel="noopener" class="social-btn facebook">Facebook</a>
+          <a href="https://www.instagram.com/yanliving.ma" target="_blank" rel="noopener" class="social-btn instagram">Instagram</a>
+          <a href="https://api.whatsapp.com/send/?phone=212762290202" target="_blank" rel="noopener" class="social-btn whatsapp">WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="contact-form-wrap reveal">
+        <form class="contact-form" id="contactForm" novalidate>
+          <h3>Envoyez-nous un message</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="prenom">Prénom</label>
+              <input type="text" id="prenom" placeholder="Votre prénom" required />
+            </div>
+            <div class="form-group">
+              <label for="nom">Nom</label>
+              <input type="text" id="nom" placeholder="Votre nom" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="telephone">Téléphone</label>
+            <input type="tel" id="telephone" placeholder="+212 6xx xxx xxx" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="votre@email.com" />
+          </div>
+          <div class="form-group">
+            <label>Votre besoin</label>
+            <div class="radio-group">
+              <label class="radio-label">
+                <input type="radio" name="besoin" value="Appartement" /> Appartement
+              </label>
+              <label class="radio-label">
+                <input type="radio" name="besoin" value="Studio" /> Studio
+              </label>
+              <label class="radio-label">
+                <input type="radio" name="besoin" value="Commercial" /> Magasin Commercial
+              </label>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="4" placeholder="Votre message..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">
+            <span class="btn-text">Envoyer →</span>
+            <span class="btn-loading" style="display:none">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="spin">
+                <circle cx="12" cy="12" r="10" stroke-dasharray="60" stroke-dashoffset="20"/>
+              </svg>
+              Envoi…
+            </span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="https://yanliving.com/wp-content/uploads/2026/01/Yan-Living.png" alt="YAN LIVING" class="footer-logo" />
+        <p>Nous pouvons vous aider à trouver le bien immobilier idéal ou à obtenir le meilleur prix pour celui que vous possédez déjà.</p>
+        <a href="#contact" class="btn-ghost-light">Consultation Gratuite</a>
+      </div>
+      <div class="footer-nav">
+        <h5>Navigation</h5>
+        <a href="#hero">Accueil</a>
+        <a href="#rooftop">Rooftop</a>
+        <a href="#emplacement">Emplacement</a>
+        <a href="#projets">Projets</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-contact">
+        <h5>Contact</h5>
+        <p>07, route El Jadida,<br />Casablanca, Maroc</p>
+        <a href="mailto:Contact@yanliving.ma">Contact@yanliving.ma</a>
+        <a href="tel:+2120762290202">+212 762 290 202</a>
+        <p class="footer-hours">Lun–Dim · 9h00 – 19h00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2021 – 2026 YAN LIVING. Tous droits réservés. Développé par <a href="http://LeMarketing.ma" target="_blank" rel="noopener">LeMarketing</a></p>
+      <div class="footer-socials">
+        <a href="https://www.facebook.com/people/YAN-Living/61557669974969/" target="_blank" rel="noopener">FB</a>
+        <a href="https://www.instagram.com/yanliving.ma" target="_blank" rel="noopener">IG</a>
+        <a href="mailto:contact@yanliving.ma">✉</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://api.whatsapp.com/send/?phone=212762290202" class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+      <path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.557 4.12 1.527 5.849L0 24l6.335-1.521A11.944 11.944 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.007-1.373l-.36-.214-3.73.895.942-3.633-.235-.374A9.818 9.818 0 1112 21.818z"/>
+    </svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
